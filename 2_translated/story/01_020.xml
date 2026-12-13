@@ -47,12 +47,11 @@
     <Entry>
       <PointerOffset>180</PointerOffset>
       <JapaneseText></JapaneseText>
-      <EnglishText>Ah, you seem to be a bit nervous.
-I'm sure we'll come to understand eachother little by little.
+      <EnglishText>
 </EnglishText>
       <Notes>Empty Line</Notes>
       <Id>0</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>452</PointerOffset>

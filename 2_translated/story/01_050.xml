@@ -31,37 +31,37 @@
     <Entry>
       <PointerOffset>620</PointerOffset>
       <JapaneseText>トーティスの橋</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Toltus Bridge</EnglishText>
       <Notes>System Message</Notes>
       <Id>0</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>908</PointerOffset>
       <JapaneseText>うんしょ、うんしょ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Hnng, hnnng.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>1</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1396</PointerOffset>
       <JapaneseText>アミィちゃーん！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ami!</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>2</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1756</PointerOffset>
       <JapaneseText>あ、クレスさん！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Oh, Cless!</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>3</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1940</PointerOffset>
@@ -74,50 +74,52 @@
     <Entry>
       <PointerOffset>2268</PointerOffset>
       <JapaneseText>ふう。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Phew.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>5</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>2884</PointerOffset>
       <JapaneseText>すごい荷物だね。魚に肉に野菜……。
 どうするの、こんなに。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>That's quite the package you're carrying.
+Fish, meat, and veggies.
+What are you planing with all this?</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>6</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3348</PointerOffset>
       <JapaneseText>お兄ちゃんたちが、帰ってくるんです。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Big Brother and the others are on their way back.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>7</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3612</PointerOffset>
       <JapaneseText>だから、皆の食事の用意をするように、って
 ゴーリさんが。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>So Goalie instructed me to make food for everyone.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>8</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3932</PointerOffset>
       <JapaneseText>そっか。
 ……よし、手伝うよ！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>I see. Alright, I'll help out!</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>9</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>4444</PointerOffset>
@@ -130,80 +132,80 @@
     <Entry>
       <PointerOffset>4500</PointerOffset>
       <JapaneseText>荷物運びを手伝ってもらう&lt;nl&gt;</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Let Cless help you with the groceries.</EnglishText>
       <Notes>Choice text</Notes>
       <Id>11</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>4508</PointerOffset>
       <JapaneseText>ひとりで大丈夫、と遠慮する&lt;nl&gt;</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Be more reserved and handle it by yourself.</EnglishText>
       <Notes>Choice text</Notes>
       <Id>12</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>4516</PointerOffset>
       <JapaneseText>きっぱり断る&lt;nl&gt;</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Strongly refuse.</EnglishText>
       <Notes>Choice text</Notes>
       <Id>13</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>4996</PointerOffset>
       <JapaneseText>……いいんですか？</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Are you sure?</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>14</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>5244</PointerOffset>
       <JapaneseText>まかせてよ！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Leave it to me!</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>15</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>5604</PointerOffset>
       <JapaneseText>……よいしょっ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Hmph.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>16</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>5772</PointerOffset>
       <JapaneseText>――あっ！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ah!</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>17</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>6980</PointerOffset>
       <JapaneseText>あっ、魚が！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Oh no, the fish!</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>18</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>7332</PointerOffset>
       <JapaneseText>ま、待てっ！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>W-Wait!</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>19</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>7788</PointerOffset>
@@ -216,75 +218,76 @@
     <Entry>
       <PointerOffset>8052</PointerOffset>
       <JapaneseText>クレスさん、そっちそっち。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Cless, over there.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>21</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>8316</PointerOffset>
       <JapaneseText>よし！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Great!</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>22</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>8836</PointerOffset>
       <JapaneseText>……そらっ！	捕まえた！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>There! Gotcha!</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>23</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>9172</PointerOffset>
       <JapaneseText>あっ！クレスさん、危ない！
 そっちは川―― </JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ah, watch out Cless!
+That's the river—</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>24</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>9524</PointerOffset>
       <JapaneseText>え？</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Huh?</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>25</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>9812</PointerOffset>
       <JapaneseText>うわっ……。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Whoa.</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>26</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>10108</PointerOffset>
       <JapaneseText>とっとっとっ……。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>That was close...</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>27</Id>
-      <Status>To Do</Status>
+      <Status>Problematic</Status>
     </Entry>
     <Entry>
       <PointerOffset>10604</PointerOffset>
       <JapaneseText>わあっ！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Aaah!</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>28</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>11140</PointerOffset>
@@ -297,49 +300,49 @@
     <Entry>
       <PointerOffset>11500</PointerOffset>
       <JapaneseText>クレスさんっ、大丈夫ですか！？</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Are you alright Cless!?</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>30</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>12132</PointerOffset>
       <JapaneseText>あ、うん、大丈夫。
 ……ごめん、魚、逃がしちゃった。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Yeah, I'm fine. Sorry, I let the fish get away.</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>31</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>12428</PointerOffset>
       <JapaneseText>あ……。
 くすっ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ah, hehe.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>32</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>12924</PointerOffset>
       <JapaneseText>クレスさん、頭の上。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Cless, your head.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>33</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>13332</PointerOffset>
       <JapaneseText>え、何？</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Huh, what?</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>34</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>13500</PointerOffset>
@@ -352,20 +355,20 @@
     <Entry>
       <PointerOffset>13972</PointerOffset>
       <JapaneseText>いってぇ！	ザ、ザリガニ！？</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ouch! A l-lobster!?</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>36</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>14604</PointerOffset>
       <JapaneseText>うわっ、あっ、あっ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Whoa, whoaa.</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>37</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>15876</PointerOffset>
@@ -378,38 +381,38 @@
     <Entry>
       <PointerOffset>16308</PointerOffset>
       <JapaneseText>ふぅーっ、ふぅーっ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Pff pffft</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>39</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>16988</PointerOffset>
       <JapaneseText>あはっ……あはははっ！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ahahahahahaha.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>40</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>17332</PointerOffset>
       <JapaneseText>ははっ、ははははは。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Hahahahahahahaha.</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>41</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>17876</PointerOffset>
       <JapaneseText>……おい。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Hey.</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>42</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>18172</PointerOffset>
@@ -422,20 +425,20 @@
     <Entry>
       <PointerOffset>18452</PointerOffset>
       <JapaneseText>あ……。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ah...</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>44</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>18956</PointerOffset>
       <JapaneseText>お兄ちゃん！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Big Brother!</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>45</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>19100</PointerOffset>
@@ -449,94 +452,95 @@
       <PointerOffset>19564</PointerOffset>
       <JapaneseText>そんな、悪いです。
 一人で大丈夫ですから。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>I'd feel bad. I can handle it by myself.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>47</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>19940</PointerOffset>
       <JapaneseText>いいからいいから。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>C'mon, it's fine.</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>48</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>20220</PointerOffset>
       <JapaneseText>……よいしょっと。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>There we go.</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>49</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>20796</PointerOffset>
       <JapaneseText>すいません、クレスさん。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Sorry Cless.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>50</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>21124</PointerOffset>
       <JapaneseText>違うよ、アミィちゃん。
 こういうときは、ありがとう、でしょ？</JapaneseText>
-      <EnglishText/>
+      <EnglishText>That's not it Ami.
+You should say thanks, right?</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>51</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>21660</PointerOffset>
       <JapaneseText>あ、そうですね！
 ありがとうございます、クレスさん。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ah, you're right. Thank you very much Cless.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>52</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>22180</PointerOffset>
       <JapaneseText>どう致しまして。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>You're welcome.</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>53</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>22700</PointerOffset>
       <JapaneseText>……うふふ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Hehe...</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>54</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>22964</PointerOffset>
       <JapaneseText>……ははっ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Haha...</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>55</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>23532</PointerOffset>
       <JapaneseText>……おい。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Hey.</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>56</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>23804</PointerOffset>
@@ -549,20 +553,20 @@
     <Entry>
       <PointerOffset>24052</PointerOffset>
       <JapaneseText>あ……。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ah...</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>58</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>24556</PointerOffset>
       <JapaneseText>お兄ちゃん！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Big Brother!</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>59</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>24700</PointerOffset>
@@ -576,49 +580,50 @@
       <PointerOffset>25132</PointerOffset>
       <JapaneseText>駄目、クレスさん！
 ……お兄ちゃんに、怒られるから……。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Don't Cless!
+Big Brother would get upset with me...</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>61</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>25460</PointerOffset>
       <JapaneseText>黙ってれば判らないよ。
 ゴーリさんもゴーリさんだよ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>No one has to know. Goalie is also to blame.</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>62</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>25924</PointerOffset>
       <JapaneseText>こんな小さい女の子に、
 こんな荷物を運ばせるなんて。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Making a small girl carry something so large by herself.</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>63</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>26332</PointerOffset>
       <JapaneseText>仕事……だから。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>It's... ...my job after all.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>64</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>26892</PointerOffset>
       <JapaneseText>アミィちゃん……。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ami...</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>65</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>27036</PointerOffset>
@@ -631,11 +636,11 @@
     <Entry>
       <PointerOffset>27580</PointerOffset>
       <JapaneseText>……おい。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Hey.</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>67</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>27676</PointerOffset>
@@ -648,20 +653,20 @@
     <Entry>
       <PointerOffset>27972</PointerOffset>
       <JapaneseText>あ……。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ah...</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>69</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>28476</PointerOffset>
       <JapaneseText>お兄ちゃん！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Big Brother!</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>70</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>28620</PointerOffset>
@@ -674,48 +679,49 @@
     <Entry>
       <PointerOffset>29876</PointerOffset>
       <JapaneseText>親切ぶって、アミィに近づくんじゃねえ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Don't be actin' all friendly and gettin' close to Ami.</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>72</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>30268</PointerOffset>
       <JapaneseText>お兄ちゃん！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Big Brother!</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>73</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>30700</PointerOffset>
       <JapaneseText>僕は、そんなつもりじゃ……。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>I... didn't mean to do anything like that.</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>74</Id>
-      <Status>To Do</Status>
+      <Status>Problematic</Status>
     </Entry>
     <Entry>
       <PointerOffset>30964</PointerOffset>
       <JapaneseText>ちっ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Tch,</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>75</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>31500</PointerOffset>
       <JapaneseText>――行くぞ、アミィ。
 皆、腹を空かせてるんだ。荷物を貸せ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Let's go Ami.
+Everyone is starving, I'll carry the stuff.</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>76</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>31644</PointerOffset>
@@ -728,35 +734,35 @@
     <Entry>
       <PointerOffset>32244</PointerOffset>
       <JapaneseText>クレスにきちんとあやまる&lt;nl&gt;</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Apologize to Cless.</EnglishText>
       <Notes>Choice text</Notes>
       <Id>78</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>32252</PointerOffset>
       <JapaneseText>クレスにおじぎだけする&lt;nl&gt;</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Bow to Cless.</EnglishText>
       <Notes>Choice text</Notes>
       <Id>79</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>32260</PointerOffset>
       <JapaneseText>チェスターの後を追う&lt;nl&gt;</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Follow Chester.</EnglishText>
       <Notes>Choice text</Notes>
       <Id>80</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>33068</PointerOffset>
       <JapaneseText>お兄ちゃん！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Big Brother!</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>81</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>33212</PointerOffset>
@@ -769,58 +775,59 @@
     <Entry>
       <PointerOffset>33564</PointerOffset>
       <JapaneseText>……ごめんなさい、クレスさん。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Sorry about that Cless.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>83</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>33940</PointerOffset>
       <JapaneseText>あの……お手伝いしてくれて、
 嬉しかったです！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Um... I'm glad you wanted to help me!</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>84</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>34356</PointerOffset>
       <JapaneseText>アミィ！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ami!</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>85</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>34828</PointerOffset>
       <JapaneseText>もう！ いま行くよ！
 ……それじゃ！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Geez, I'm coming!
+Bye!</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>86</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>35476</PointerOffset>
       <JapaneseText>がんばって。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Keep at it.</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>87</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>35820</PointerOffset>
       <JapaneseText>はい！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Yeah!</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>88</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>36044</PointerOffset>
@@ -833,11 +840,11 @@
     <Entry>
       <PointerOffset>36404</PointerOffset>
       <JapaneseText>……いい子だな、アミィちゃんて。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ami's a good kid.</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>90</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>36548</PointerOffset>
@@ -850,20 +857,20 @@
     <Entry>
       <PointerOffset>37364</PointerOffset>
       <JapaneseText>ごめんなさい、クレスさん。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Sorry about that Cless.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>92</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>37764</PointerOffset>
       <JapaneseText>――待ってよ、お兄ちゃん！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Wait up, Big Brother!</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>93</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>38004</PointerOffset>
@@ -876,11 +883,11 @@
     <Entry>
       <PointerOffset>38332</PointerOffset>
       <JapaneseText>……大変なんだな、あの二人。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Those two sure have it rough.</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>95</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>38476</PointerOffset>
@@ -893,11 +900,11 @@
     <Entry>
       <PointerOffset>38964</PointerOffset>
       <JapaneseText>待ってよ、お兄ちゃん！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Wait up, Big Brother!</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>97</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>39140</PointerOffset>
@@ -918,11 +925,11 @@
     <Entry>
       <PointerOffset>39668</PointerOffset>
       <JapaneseText>……ふう。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Sigh...</EnglishText>
       <Notes/>
       <SpeakerId>3900</SpeakerId>
       <Id>100</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>39812</PointerOffset>

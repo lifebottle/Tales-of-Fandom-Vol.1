@@ -39,55 +39,55 @@
     <Entry>
       <PointerOffset>724</PointerOffset>
       <JapaneseText>バークライト家</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Burklight Household</EnglishText>
       <Notes>System Message</Notes>
       <Id>1</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1300</PointerOffset>
       <JapaneseText>ごほっごほっ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Cough Cough.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>2</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>2260</PointerOffset>
       <JapaneseText>大丈夫か、アミィ！？</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Are you okay, Ami!?</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>3</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>2556</PointerOffset>
       <JapaneseText>ごほっ……だいじょうぶ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Cough... ...I'm fine.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>4</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>2980</PointerOffset>
       <JapaneseText>ちょっとほこりっぽかっただけだから。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>It was pretty dusty in here.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>5</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3276</PointerOffset>
       <JapaneseText>心配しないで、お兄ちゃん。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Don't worry big brother.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>6</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3492</PointerOffset>
@@ -100,11 +100,11 @@
     <Entry>
       <PointerOffset>3852</PointerOffset>
       <JapaneseText>長いこと掃除をしておらんかったからな。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>This place hasn't been cleaned up in a while.</EnglishText>
       <Notes/>
       <SpeakerId>4400</SpeakerId>
       <Id>8</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3996</PointerOffset>
@@ -118,49 +118,51 @@
       <PointerOffset>4500</PointerOffset>
       <JapaneseText>掃除道具がどこにあるかは、
 お前たちの方が詳しいだろう。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>I'm sure the two of you know more about where the brooms and dustpans are than me.</EnglishText>
       <Notes/>
       <SpeakerId>4400</SpeakerId>
       <Id>10</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>4716</PointerOffset>
       <JapaneseText>チェスター、狩猟隊は三日後に出発だ。
 それまでに準備を済ませておけよ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>The hunters will be departing in three days Chester.
+Make sure you're ready to go by then.</EnglishText>
       <Notes/>
       <SpeakerId>4400</SpeakerId>
       <Id>11</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>5076</PointerOffset>
       <JapaneseText>アミィは、あとで教会に行きなさい。
 仕事を紹介してくれるから。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Please go to the church later, Ami.
+They'll introduce you to some jobs.</EnglishText>
       <Notes/>
       <SpeakerId>4400</SpeakerId>
       <Id>12</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>5372</PointerOffset>
       <JapaneseText>はい。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Yes.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>13</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>5844</PointerOffset>
       <JapaneseText>しっかりやれよ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Please do your best.</EnglishText>
       <Notes/>
       <SpeakerId>4400</SpeakerId>
       <Id>14</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>6020</PointerOffset>
@@ -181,117 +183,121 @@
     <Entry>
       <PointerOffset>6660</PointerOffset>
       <JapaneseText>えらそうにしやがって。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Who does he think he is?</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>17</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>7100</PointerOffset>
       <JapaneseText>……アミィ。
 	村の連中に愛想を振り撒いたりするな。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ami, don't be tryin' to get all buddy-buddy with the villagers here...</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>18</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>7444</PointerOffset>
       <JapaneseText>つけこまれるぞ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>They'll just take advantage of you.</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>19</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>7860</PointerOffset>
       <JapaneseText>えらそうにしやがって。
 ……アミィ、気を許すなよ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Who does he think he is?
+Don't let your guard down Ami.</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>20</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>8348</PointerOffset>
       <JapaneseText>親切な振りをしてても、どうせ、いいように
 こき使ってやろうって考えてるに違いねえ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>They might act all nice and kind, but the truth is they're probably planning on working you to the bone. </EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>21</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>8844</PointerOffset>
       <JapaneseText>えらそうにしやがって。
 ……アミィ、こんな田舎に染まるなよ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Who does he think he is?
+Don't let the countryside taint you Ami.</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>22</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>9332</PointerOffset>
       <JapaneseText>俺たちは、都会の人間なんだ。
 ここの連中とは違うんだ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>We're city-people.
+We're different from the people here.</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>23</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>9828</PointerOffset>
       <JapaneseText>えらそうにしやがって。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Who does he think he is?</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>24</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>10284</PointerOffset>
       <JapaneseText>……アミィ、
 あんな連中と口きくんじゃねえぞ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Ami, don't be listening to those folks.</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>25</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>10716</PointerOffset>
       <JapaneseText>お兄ちゃん、そんなこと言っちゃ駄目だよ。
 ユークリッドに、お家、もうないんだから。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>You can't be saying stuff like that Big Brother.
+We no longer have a place to stay in Euclid.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>26</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>11012</PointerOffset>
       <JapaneseText>頑張って、皆と仲良くならなきゃ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>We have to do our best and get along with everyone.</EnglishText>
       <Notes/>
       <SpeakerId>3800</SpeakerId>
       <Id>27</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>11308</PointerOffset>
       <JapaneseText>けっ。お断りだね。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Heh, I'll pass.</EnglishText>
       <Notes/>
       <SpeakerId>4000</SpeakerId>
       <Id>28</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
   </Strings>
 </SceneText>

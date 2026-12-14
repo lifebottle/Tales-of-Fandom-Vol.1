@@ -23,131 +23,131 @@
     <Entry>
       <PointerOffset>204</PointerOffset>
       <JapaneseText></JapaneseText>
-      <EnglishText></EnglishText>
+      <EnglishText/>
       <Notes>Empty Line</Notes>
       <Id>0</Id>
-      <Status>Done</Status>
+      <Status>To Do</Status>
     </Entry>
     <Entry>
       <PointerOffset>668</PointerOffset>
       <JapaneseText>バークライト家
 現在</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Burklight Household (Present Time)</EnglishText>
       <Notes>System Message</Notes>
       <Id>1</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>956</PointerOffset>
       <JapaneseText>お断りだね。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>You don't want to, huh.</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>2</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1316</PointerOffset>
       <JapaneseText>おい。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Hey.</EnglishText>
       <Notes/>
       <SpeakerId>3600</SpeakerId>
       <Id>3</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1644</PointerOffset>
       <JapaneseText>ふふっ……あの頃のお兄ちゃんって、
 本当、頑固だったよね。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Hehe, in the past you were quite the stubborn one.</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>4</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1988</PointerOffset>
       <JapaneseText>そうか？</JapaneseText>
-      <EnglishText/>
+      <EnglishText>That so?</EnglishText>
       <Notes/>
       <SpeakerId>3600</SpeakerId>
       <Id>5</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>2412</PointerOffset>
       <JapaneseText>そうよ。おかげで
 あたしがいろいろ言われたんだから。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Yeah, thanks to you, I got told all kinds of stuff.</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>6</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>2692</PointerOffset>
       <JapaneseText>お兄ちゃん、
 いっつも村にいないんだもん。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>You're barely in the village Big Brother.</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>7</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>2908</PointerOffset>
       <JapaneseText>だから、あたしが一人で畑手伝って、</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Tha's why I've been helping out with the fields by myself,</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>8</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3172</PointerOffset>
       <JapaneseText>教会の奉仕活動もやって、</JapaneseText>
-      <EnglishText/>
+      <EnglishText>volunteering at the church, and</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>9</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3484</PointerOffset>
       <JapaneseText>お裁縫も習って……。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>learinng how to sow.</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>10</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3972</PointerOffset>
       <JapaneseText>おいおい、しょうがないだろ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Hey, that's not my fault.</EnglishText>
       <Notes/>
       <SpeakerId>3600</SpeakerId>
       <Id>11</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>4500</PointerOffset>
       <JapaneseText>俺はゴーリ親爺の狩猟隊に
 参加してたんだからよ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>I've been helping out old man Goalie with the hunts.</EnglishText>
       <Notes/>
       <SpeakerId>3600</SpeakerId>
       <Id>12</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>4796</PointerOffset>
       <JapaneseText>ふふ……わかってる。冗談よ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Hehe, I know. I'm just kidding.</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>13</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>5180</PointerOffset>
@@ -160,96 +160,96 @@
     <Entry>
       <PointerOffset>5612</PointerOffset>
       <JapaneseText>……でもな、悪かったとは思ってるんだぜ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>But, I do feel bad about it.</EnglishText>
       <Notes/>
       <SpeakerId>3600</SpeakerId>
       <Id>15</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>5940</PointerOffset>
       <JapaneseText>お兄ちゃん？</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Big Brother?</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>16</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>6204</PointerOffset>
       <JapaneseText>本当なら、村のガキどもと、もっと
 遊ばせてやりたかったんだけどな……。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>The truth is, I'd like it if you were able to play more with the kids in the village...</EnglishText>
       <Notes/>
       <SpeakerId>3600</SpeakerId>
       <Id>17</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>6500</PointerOffset>
       <JapaneseText>や、やだな、冗談だっていったでしょ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>D-Don't be like that, I was only joking.</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>18</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>7140</PointerOffset>
       <JapaneseText>お兄ちゃんが、大人の人たちに混じって
 頑張ってくれてたの、あたし知ってるもん。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>I know you've been doing your best in your own way with the adults.</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>19</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>7612</PointerOffset>
       <JapaneseText>……それに、
 クレスさんがよく声をかけてくれたし。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Besides, Cless talks with me often.</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>20</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>7876</PointerOffset>
       <JapaneseText>クレス、か……。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Cless, huh...</EnglishText>
       <Notes/>
       <SpeakerId>3600</SpeakerId>
       <Id>21</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>8172</PointerOffset>
       <JapaneseText>うん。あたし、今でも覚えてるよ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Yep, I still remember.</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>22</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>8676</PointerOffset>
       <JapaneseText>お兄ちゃんとクレスさんが、
 広場で鉢合わせした日のこと。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>The day when you and Cless bumped into eachother at the  plaza.</EnglishText>
       <Notes/>
       <SpeakerId>3700</SpeakerId>
       <Id>23</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>8972</PointerOffset>
       <JapaneseText>ああ、俺も覚えてる。懐かしいぜ。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Yeah, I also remember. </EnglishText>
       <Notes/>
       <SpeakerId>3600</SpeakerId>
       <Id>24</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
   </Strings>
 </SceneText>
